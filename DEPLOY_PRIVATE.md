@@ -14,54 +14,46 @@
 
 ---
 
-## 第一步：新建 GitHub Repo
+## 第一步：GitHub Repo ✅
 
-1. 到 https://github.com/new
-2. Repository name：`TESTINGH-cloud`
-3. **Private**（建議）
-4. 不要加 README（本地已有）
-5. Create repository
+- https://github.com/HungYiL/TESTINGH-cloud.git
+- 程式已 push 到 `main`
 
-## 第二步：推程式
-
-```powershell
-cd D:\grok-workspace\TESTINGH-cloud
-git init
-git add .
-git commit -m "Initial TESTINGH private cloud deployment"
-git branch -M main
-git remote add origin https://github.com/HungYiL/TESTINGH-cloud.git
-git push -u origin main
-```
-
-## 第三步：新建 Railway 專案（不要開舊的）
+## 第二步：新建 Railway 專案（不要開舊的）
 
 1. https://railway.app → **New Project**
 2. **Deploy from GitHub repo** → 選 **`TESTINGH-cloud`**（不是 English-Learning）
 3. 專案命名建議：`testingh-private`
 
-## 第四步：Volume（資料持久化）
+## 第三步：Volume（資料持久化）
 
 1. Railway 專案 → **+ New** → **Volume**
 2. Mount path：`/data`
 3. 掛到 web service
 
-## 第五步：環境變數 Variables
+## 第四步：環境變數 Variables
 
 在 **TESTINGH-cloud** 這個 service 設定：
 
 ```
 APP_PASSWORD=（強密碼，20字元以上）
 APP_SECRET_KEY=（隨機32字元以上）
-GROK_AUTH=api_key
-XAI_API_KEY=xai-...（IT 開通後；Coach 需要）
-GROK_MODEL=grok-4.3
 DATA_DIR=/data
 FLASK_SECURE_COOKIE=1
 COACH_RATE_LIMIT_PER_MIN=15
 ```
 
-## 第六步：產生新網址
+**等 IT 開通後再加（Coach 才會動）：**
+
+```
+GROK_AUTH=api_key
+XAI_API_KEY=xai-...
+GROK_MODEL=grok-4.3
+```
+
+> 現階段：雲端可先用手機看筆記本 / Flashcards；Coach 繼續用本機 `localhost:5001`（OAuth）。
+
+## 第五步：產生新網址
 
 Settings → Networking → **Generate Domain**
 

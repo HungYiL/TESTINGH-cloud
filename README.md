@@ -14,6 +14,12 @@
 - SQLite 存在 Railway Volume（`/data`）
 - Grok API（雲端用 `XAI_API_KEY`）
 
+## 狀態（2026-07-03）
+
+- GitHub：https://github.com/HungYiL/TESTINGH-cloud
+- Railway：待你建立 `testingh-private`
+- Grok Coach 雲端：**等 IT 開 `XAI_API_KEY`**；本機先用 OAuth
+
 ## 快速部署
 
 見 [DEPLOY_PRIVATE.md](DEPLOY_PRIVATE.md)
