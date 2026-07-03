@@ -1,0 +1,8 @@
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.env
+weakness_analysis.json
+my_profile.md
+GROK_AUTH.md

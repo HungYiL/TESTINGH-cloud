@@ -1,0 +1,9 @@
+# 新 Railway 專案：testingh-private（勿連到 english-learning-production）
+
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
